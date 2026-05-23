@@ -1,0 +1,28 @@
+# Build outputs
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio
+.vs/
+
+# Rider / others
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test / temp
+temp_build_verify/
+REPORTS/
+
+# Misc
+*.pdb
+*.cache
+
